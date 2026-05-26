@@ -1,53 +1,49 @@
 # SpendLens AI Spend Audit
 
-SpendLens is a production-minded Next.js 15 SaaS app that helps startups audit recurring AI spend, identify wasted seats and over-provisioned plans, calculate monthly and annual savings, capture leads, and publish shareable audit URLs.
+SpendLens is a Next.js 15 SaaS app for seed-stage founders and startup operators who need to find wasted spend across ChatGPT, Claude, Cursor, Copilot, Gemini, OpenAI API, and Anthropic API. It turns a short spend intake into deterministic savings recommendations, an AI-polished executive summary, lead capture, and shareable audit URLs.
 
-## Why this product works
+## Demo
 
-AI tooling now spreads across engineering, support, marketing, and founder workflows. The waste pattern is predictable: unused seats, duplicated subscriptions, premium plans assigned to light users, and API workloads routed to expensive models by default. SpendLens turns that mess into a clear audit artifact a founder can share with finance or engineering.
+- Deployed URL: **Add your Vercel URL here after deployment**
+- Screen recording: **Add a 30-second Loom/YouTube link here after recording**
 
-## Stack
+### Screenshots
 
-- Next.js 15 App Router, React 19, TypeScript
-- Tailwind CSS and shadcn-style component primitives
-- React Hook Form, Zod, Zustand persistence
-- Supabase Postgres for audits and lead capture
-- Anthropic/OpenAI for concise narrative summaries only
-- Vitest for deterministic audit-engine coverage
-- Vercel-ready environment setup and GitHub Actions CI
+These must be replaced with real deployed screenshots before final submission.
 
-## Local Setup
+1. Home/intake screen: `docs/screenshots/01-intake.png`
+2. Audit results screen: `docs/screenshots/02-results.png`
+3. Public share URL screen: `docs/screenshots/03-public-audit.png`
+
+## Quick Start
 
 ```bash
 npm install
 npm run dev
 ```
 
-Create `.env.local` from `.env.example`. The app runs without Supabase or AI keys, using fallback summaries and local response IDs. Public share URLs require Supabase because Vercel serverless functions do not provide durable local storage.
+Open `http://localhost:3000`. Copy `.env.example` to `.env.local` when wiring Supabase, AI summaries, and email confirmation.
 
-## Environment Variables
-
-- `NEXT_PUBLIC_APP_URL`: deployed URL, used for Open Graph and email links.
-- `NEXT_PUBLIC_SUPABASE_URL`: Supabase project URL.
-- `SUPABASE_SERVICE_ROLE_KEY`: server-only key for inserts and confirmation updates.
-- `ANTHROPIC_API_KEY` or `OPENAI_API_KEY`: optional AI summary provider.
-- `RESEND_API_KEY`: optional email confirmation delivery.
-- `EMAIL_FROM`: sender identity for confirmation emails.
-
-## Deployment
+## Deploy
 
 1. Create a Supabase project and run [supabase/schema.sql](/C:/Users/diksh/OneDrive/Documents/Credex_Assignment/supabase/schema.sql).
-2. Add environment variables in Vercel.
-3. Deploy with Vercel's Next.js preset.
-4. Confirm `/`, `/audit/[id]`, and `/confirm/[token]` render in production.
+2. Add the Vercel environment variables from `.env.example`.
+3. Deploy with the Vercel Next.js preset.
+4. Set `NEXT_PUBLIC_APP_URL` to the production URL so Open Graph and confirmation links resolve correctly.
 
-## Product Surface
+## Decisions
 
-- Premium mobile-first SaaS landing/workspace
-- Multi-tool spend intake
-- Persistent draft state
-- Deterministic recommendations
-- AI-polished summary with safe fallback
-- Lead capture and email confirmation
-- Public audit URLs with Open Graph metadata
-- Basic abuse throttling by email hash and request fingerprint
+1. **Deterministic audit engine over AI-generated math.** Financial recommendations must be explainable, testable, and safe; AI only writes summary prose.
+2. **Supabase over a custom backend.** The assignment needs persistence, public URLs, and lead capture quickly; Supabase gives Postgres durability without slowing product delivery.
+3. **Server actions for audit creation.** The form stays simple while secrets, abuse checks, persistence, and AI calls remain server-only.
+4. **Zustand persistence for drafts.** A long intake form should survive refreshes without introducing auth or account setup friction.
+5. **Graceful provider fallback.** Missing Anthropic/OpenAI/Resend keys should not break the audit; local demos and CI still work.
+
+## Quality Gates
+
+```bash
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```

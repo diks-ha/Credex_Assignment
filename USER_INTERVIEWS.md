@@ -1,20 +1,57 @@
-# User Interview Plan
+# User Interviews
 
-## Target Participants
+This file still needs three real conversations before submission. I will not fabricate them because the assignment explicitly says fake interviews are an instant reject.
 
-- Startup founders.
-- Engineering managers.
-- Ops and finance leads.
-- Developers using AI coding tools daily.
+Use this exact structure after you talk to each person for 10-15 minutes.
 
-## Questions
+## Interview 1 — Replace With Real Notes
 
-- Which AI tools are currently expensed by your team?
-- Who owns renewals and access reviews?
-- How often do you remove inactive seats?
-- What would make a savings recommendation trustworthy?
-- Would a shareable audit help you convince your team to change plans?
+**Name / initials:**  
+**Role:**  
+**Company stage:**  
 
-## Signals To Watch
+**Direct quotes:**
 
-Strong signal: users know spend is messy but do not know where to start. Weak signal: users see AI tools as too small a line item to review.
+- "..."
+- "..."
+- "..."
+
+**Most surprising thing they said:**  
+
+**What it changed about the design:**  
+
+## Interview 2 — Replace With Real Notes
+
+**Name / initials:**  
+**Role:**  
+**Company stage:**  
+
+**Direct quotes:**
+
+- "..."
+- "..."
+- "..."
+
+**Most surprising thing they said:**  
+
+**What it changed about the design:**  
+
+## Interview 3 — Replace With Real Notes
+
+**Name / initials:**  
+**Role:**  
+**Company stage:**  
+
+**Direct quotes:**
+
+- "..."
+- "..."
+- "..."
+
+**Most surprising thing they said:**  
+
+**What it changed about the design:**  
+
+## Outreach Script
+
+Hi, I am building a free AI spend audit for startup teams. It takes 3 minutes to enter tools like ChatGPT, Claude, Cursor, Copilot, and API spend, then it estimates wasted seats and savings. Could I ask you 5 quick questions about how your team tracks AI subscriptions? No pitch; I just need honest product feedback.

@@ -2,11 +2,17 @@
 
 import { Moon, Sparkles, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 
 export function ShellHeader() {
-  const { theme, setTheme } = useTheme();
-  const isDark = theme === "dark";
+  const { resolvedTheme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+  const isDark = resolvedTheme === "dark";
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   return (
     <header className="sticky top-0 z-20 border-b bg-background/80 backdrop-blur-xl">
@@ -27,7 +33,9 @@ export function ShellHeader() {
           aria-label="Toggle color theme"
           onClick={() => setTheme(isDark ? "light" : "dark")}
         >
-          {isDark ? <Sun className="h-4 w-4" aria-hidden /> : <Moon className="h-4 w-4" aria-hidden />}
+          {mounted && isDark ? <Sun className="h-4 w-4" aria-hidden /> : null}
+          {mounted && !isDark ? <Moon className="h-4 w-4" aria-hidden /> : null}
+          {!mounted ? <span className="h-4 w-4" aria-hidden /> : null}
         </Button>
       </div>
     </header>

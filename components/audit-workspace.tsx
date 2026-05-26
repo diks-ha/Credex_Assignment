@@ -79,8 +79,9 @@ export function AuditWorkspace() {
     typeof window !== "undefined" && result?.id ? `${window.location.origin}/audit/${result.id}` : "";
 
   return (
-    <section className="container grid gap-6 py-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-12">
-      <div className="space-y-6">
+    <>
+      <section className={result ? "container grid gap-6 py-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-12" : "container py-8 lg:py-12"}>
+        <div className="space-y-6">
         <div className="max-w-3xl">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground">
             <ShieldCheck className="h-3.5 w-3.5 text-primary" aria-hidden />
@@ -210,12 +211,23 @@ export function AuditWorkspace() {
             </form>
           </CardContent>
         </Card>
-      </div>
+        </div>
 
-      <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
-        <ResultsPanel result={result} shareUrl={shareUrl} />
-      </aside>
-    </section>
+        {result ? (
+          <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+            <ResultsPanel result={result} shareUrl={shareUrl} />
+          </aside>
+        ) : null}
+      </section>
+
+      {!result ? (
+        <footer className="border-t bg-background/70 py-8 backdrop-blur">
+          <div className="container">
+            <ResultsPanel result={null} />
+          </div>
+        </footer>
+      ) : null}
+    </>
   );
 }
 
