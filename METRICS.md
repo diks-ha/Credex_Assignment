@@ -1,6 +1,6 @@
 # Metrics
 
-The North Star metric is **qualified annual savings discovered**. It is better than DAU or raw traffic because this is not a daily-use consumer app. A founder may only audit spend quarterly, but if the audit finds $6,000 in credible annual savings, the product created real value and a strong reason to talk to Credex.
+The North Star metric is qualified annual savings discovered. It is better than DAU or raw traffic because this is not a daily-use consumer app. A founder may only audit spend quarterly, but if the audit finds $6,000 in credible annual savings, the product created real value and a strong reason to talk to Credex.
 
 Three input metrics drive the North Star. First, completed audits: without completion, no value is created. Second, average number of tools entered per audit: shallow audits produce weaker savings and weaker trust. Third, percentage of audits with at least one recommendation above $1,000 annual savings: this shows whether the product is reaching teams with meaningful pain.
 

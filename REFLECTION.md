@@ -18,12 +18,12 @@ AI was useful for acceleration, but I did not trust it with financial truth. I u
 
 ## 5. Self-rating
 
-**Discipline: 7/10.** I shipped a working product slice with tests and docs, but the git-history requirement is still weak and needs earlier commits across more days.
+Discipline: 7/10. I shipped a working product slice with tests and docs, but the git-history requirement is still weak and needs earlier commits across more days.
 
-**Code quality: 8/10.** The core engine is typed, deterministic, tested, and separated from provider integrations; the next quality jump would be Playwright and repository integration tests.
+Code quality: 8/10. The core engine is typed, deterministic, tested, and separated from provider integrations; the next quality jump would be Playwright and repository integration tests.
 
-**Design sense: 8/10.** The UI is focused, premium, and mobile-aware, and the preview placement reversal improved hierarchy.
+Design sense: 8/10. The UI is focused, premium, and mobile-aware, and the preview placement reversal improved hierarchy.
 
-**Problem-solving: 8/10.** I debugged the stale Next/runtime issue by following the stack trace and validating dependency hypotheses instead of guessing at React components.
+Problem-solving: 8/10. I debugged the stale Next/runtime issue by following the stack trace and validating dependency hypotheses instead of guessing at React components.
 
-**Entrepreneurial thinking: 7/10.** The product has a clear lead-gen wedge and savings story, but it still needs real interviews and deployment analytics to prove demand.
+Entrepreneurial thinking: 7/10. The product has a clear lead-gen wedge and savings story, but it still needs real interviews and deployment analytics to prove demand.

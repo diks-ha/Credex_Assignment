@@ -4,16 +4,16 @@ SpendLens is a Next.js 15 SaaS app for seed-stage founders and startup operators
 
 ## Demo
 
-- Deployed URL: **Add your Vercel URL here after deployment**
-- Screen recording: **Add a 30-second Loom/YouTube link here after recording**
+- Deployed URL: (https://credex-assignment-ivory.vercel.app/)
+
 
 ### Screenshots
 
 These must be replaced with real deployed screenshots before final submission.
 
-1. Home/intake screen: `docs/screenshots/01-intake.png`
-2. Audit results screen: `docs/screenshots/02-results.png`
-3. Public share URL screen: `docs/screenshots/03-public-audit.png`
+1. Home/intake screen: `C:\Users\diksh\OneDrive\Documents\Credex_Assignment\images\intake_01.png`
+2. Audit results screen: `C:\Users\diksh\OneDrive\Documents\Credex_Assignment\images\result.png`
+3. Public share URL screen: `C:\Users\diksh\OneDrive\Documents\Credex_Assignment\images\public_audit.png`
 
 ## Quick Start
 
@@ -33,11 +33,11 @@ Open `http://localhost:3000`. Copy `.env.example` to `.env.local` when wiring Su
 
 ## Decisions
 
-1. **Deterministic audit engine over AI-generated math.** Financial recommendations must be explainable, testable, and safe; AI only writes summary prose.
-2. **Supabase over a custom backend.** The assignment needs persistence, public URLs, and lead capture quickly; Supabase gives Postgres durability without slowing product delivery.
-3. **Server actions for audit creation.** The form stays simple while secrets, abuse checks, persistence, and AI calls remain server-only.
-4. **Zustand persistence for drafts.** A long intake form should survive refreshes without introducing auth or account setup friction.
-5. **Graceful provider fallback.** Missing Anthropic/OpenAI/Resend keys should not break the audit; local demos and CI still work.
+1. Deterministic audit engine over AI-generated math. Financial recommendations must be explainable, testable, and safe; AI only writes summary prose.
+2. Supabase over a custom backend. The assignment needs persistence, public URLs, and lead capture quickly; Supabase gives Postgres durability without slowing product delivery.
+3. Server actions for audit creation. The form stays simple while secrets, abuse checks, persistence, and AI calls remain server-only.
+4. Zustand persistence for drafts. A long intake form should survive refreshes without introducing auth or account setup friction.
+5. Graceful provider fallback. Missing Anthropic/OpenAI/Resend keys should not break the audit; local demos and CI still work.
 
 ## Quality Gates
 
